@@ -1,0 +1,302 @@
+[
+  {
+    "road_name": "培新街",
+    "road_type": "街",
+    "street_name": "幸福大街",
+    "district_name": "东城区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.432355,
+    "latitude": 39.89089
+  },
+  {
+    "road_name": "公益巷",
+    "road_type": "巷",
+    "street_name": "方家胡同",
+    "district_name": "东城区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.411198,
+    "latitude": 39.9445
+  },
+  {
+    "road_name": "嘉园路",
+    "road_type": "路",
+    "street_name": "嘉园路",
+    "district_name": "丰台区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.365047,
+    "latitude": 39.842173
+  },
+  {
+    "road_name": "幸福路",
+    "road_type": "路",
+    "street_name": "幸福路",
+    "district_name": "丰台区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.372955,
+    "latitude": 39.867414
+  },
+  {
+    "road_name": "望园路",
+    "road_type": "路",
+    "street_name": "望园路",
+    "district_name": "丰台区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.286439,
+    "latitude": 39.870213
+  },
+  {
+    "road_name": "福宜街",
+    "road_type": "街",
+    "street_name": "福宜街",
+    "district_name": "丰台区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.358229,
+    "latitude": 39.858386
+  },
+  {
+    "road_name": "邻枫路",
+    "road_type": "路",
+    "street_name": "邻枫路",
+    "district_name": "丰台区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.290962,
+    "latitude": 39.833962
+  },
+  {
+    "road_name": "南中轴路",
+    "road_type": "路",
+    "street_name": "中心路",
+    "district_name": "大兴区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.41561,
+    "latitude": 39.638141
+  },
+  {
+    "road_name": "知礼街",
+    "road_type": "街",
+    "street_name": "礼贤镇",
+    "district_name": "大兴区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.466972,
+    "latitude": 39.570053
+  },
+  {
+    "road_name": "密三路",
+    "road_type": "路",
+    "street_name": "周庄子路",
+    "district_name": "平谷区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 117.045942,
+    "latitude": 40.164933
+  },
+  {
+    "road_name": "昌赤路",
+    "road_type": "路",
+    "street_name": "大庄科乡",
+    "district_name": "延庆区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.258752,
+    "latitude": 40.416834
+  },
+  {
+    "road_name": "四宝路",
+    "road_type": "路",
+    "street_name": "珍珠泉乡",
+    "district_name": "延庆区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.500179,
+    "latitude": 40.626565
+  },
+  {
+    "road_name": "康张路",
+    "road_type": "路",
+    "street_name": "西官路",
+    "district_name": "延庆区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 115.909096,
+    "latitude": 40.363557
+  },
+  {
+    "road_name": "丁东路",
+    "road_type": "路",
+    "street_name": "丁东路",
+    "district_name": "房山区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 115.991126,
+    "latitude": 39.731469
+  },
+  {
+    "road_name": "横岭路",
+    "road_type": "路",
+    "street_name": "横岭路",
+    "district_name": "房山区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 115.967903,
+    "latitude": 39.766318
+  },
+  {
+    "road_name": "公韩路",
+    "road_type": "路",
+    "street_name": "琉璃河镇",
+    "district_name": "房山区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.202082,
+    "latitude": 39.63194
+  },
+  {
+    "road_name": "张保路",
+    "road_type": "路",
+    "street_name": "祥云街",
+    "district_name": "房山区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.202821,
+    "latitude": 39.746101
+  },
+  {
+    "road_name": "良坨路",
+    "road_type": "路",
+    "street_name": "青龙湖镇",
+    "district_name": "房山区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.078922,
+    "latitude": 39.764733
+  },
+  {
+    "road_name": "岭上西路",
+    "road_type": "路",
+    "street_name": "七北路",
+    "district_name": "昌平区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.454617,
+    "latitude": 40.110634
+  },
+  {
+    "road_name": "天权路",
+    "road_type": "路",
+    "street_name": "天权路",
+    "district_name": "昌平区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.424975,
+    "latitude": 40.126932
+  },
+  {
+    "road_name": "天力街",
+    "road_type": "街",
+    "street_name": "天力街",
+    "district_name": "朝阳区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.455442,
+    "latitude": 39.89732
+  },
+  {
+    "road_name": "恒惠路",
+    "road_type": "路",
+    "street_name": "建国门外大街",
+    "district_name": "朝阳区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.455864,
+    "latitude": 39.906123
+  },
+  {
+    "road_name": "知春路",
+    "road_type": "路",
+    "street_name": "中关村东路",
+    "district_name": "海淀区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.333316,
+    "latitude": 39.976668
+  },
+  {
+    "road_name": "新苑街",
+    "road_type": "街",
+    "street_name": "二里沟中街",
+    "district_name": "海淀区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.329179,
+    "latitude": 39.935654
+  },
+  {
+    "road_name": "荷清路",
+    "road_type": "路",
+    "street_name": "双清路",
+    "district_name": "海淀区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.337107,
+    "latitude": 40.001415
+  },
+  {
+    "road_name": "板井路",
+    "road_type": "路",
+    "street_name": "板井路",
+    "district_name": "海淀区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.279676,
+    "latitude": 39.951955
+  },
+  {
+    "road_name": "丹棱街",
+    "road_type": "街",
+    "street_name": "海淀中街",
+    "district_name": "海淀区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.312193,
+    "latitude": 39.979501
+  },
+  {
+    "road_name": "门楼巷",
+    "road_type": "巷",
+    "street_name": "教子胡同",
+    "district_name": "西城区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.368135,
+    "latitude": 39.88767
+  },
+  {
+    "road_name": "里仁街",
+    "road_type": "街",
+    "street_name": "里仁街",
+    "district_name": "西城区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.370114,
+    "latitude": 39.875828
+  },
+  {
+    "road_name": "朱辛路",
+    "road_type": "路",
+    "street_name": "西周路",
+    "district_name": "通州区",
+    "city_name": "北京市",
+    "source": "高德地图",
+    "longitude": 116.55749,
+    "latitude": 39.718284
+  }
+]

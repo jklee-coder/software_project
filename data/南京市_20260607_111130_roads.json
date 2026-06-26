@@ -1,0 +1,302 @@
+[
+  {
+    "road_name": "健民路",
+    "road_type": "路",
+    "street_name": "健民路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.74924,
+    "latitude": 32.22111
+  },
+  {
+    "road_name": "和旭路",
+    "road_type": "路",
+    "street_name": "和旭路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.737327,
+    "latitude": 32.247227
+  },
+  {
+    "road_name": "旭光路",
+    "road_type": "路",
+    "street_name": "府东路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.825563,
+    "latitude": 32.329223
+  },
+  {
+    "road_name": "方新路",
+    "road_type": "路",
+    "street_name": "方新路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.781047,
+    "latitude": 32.289248
+  },
+  {
+    "road_name": "方水路",
+    "road_type": "路",
+    "street_name": "时代大道",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.773656,
+    "latitude": 32.290852
+  },
+  {
+    "road_name": "汇灵路",
+    "road_type": "路",
+    "street_name": "汇灵路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.880819,
+    "latitude": 32.334031
+  },
+  {
+    "road_name": "腾飞路",
+    "road_type": "路",
+    "street_name": "腾飞路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.866032,
+    "latitude": 32.327293
+  },
+  {
+    "road_name": "妯娌路",
+    "road_type": "路",
+    "street_name": "葛塘街道",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.709416,
+    "latitude": 32.284965
+  },
+  {
+    "road_name": "虎跃路",
+    "road_type": "路",
+    "street_name": "虎跃西路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.788039,
+    "latitude": 32.31478
+  },
+  {
+    "road_name": "新街路",
+    "road_type": "路",
+    "street_name": "金牛湖街道",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.88171,
+    "latitude": 32.455487
+  },
+  {
+    "road_name": "骁骑路",
+    "road_type": "路",
+    "street_name": "骁营路",
+    "district_name": "六合区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.865037,
+    "latitude": 32.312491
+  },
+  {
+    "road_name": "友谊街",
+    "road_type": "街",
+    "street_name": "友谊街",
+    "district_name": "建邺区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.717955,
+    "latitude": 31.967502
+  },
+  {
+    "road_name": "水韵路",
+    "road_type": "路",
+    "street_name": "梦都大街",
+    "district_name": "建邺区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.716617,
+    "latitude": 32.014127
+  },
+  {
+    "road_name": "福园街",
+    "road_type": "街",
+    "street_name": "福园街",
+    "district_name": "建邺区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.736848,
+    "latitude": 32.031705
+  },
+  {
+    "road_name": "尧新大道",
+    "road_type": "大道",
+    "street_name": "恒竞路",
+    "district_name": "栖霞区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.867423,
+    "latitude": 32.136688
+  },
+  {
+    "road_name": "金曹路",
+    "road_type": "路",
+    "street_name": "曹村路",
+    "district_name": "江宁区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.922128,
+    "latitude": 31.692195
+  },
+  {
+    "road_name": "通淮街",
+    "road_type": "街",
+    "street_name": "通淮街",
+    "district_name": "江宁区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.801814,
+    "latitude": 31.950813
+  },
+  {
+    "road_name": "锦文大道",
+    "road_type": "大道",
+    "street_name": "锦文大道",
+    "district_name": "江宁区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.591526,
+    "latitude": 31.849973
+  },
+  {
+    "road_name": "雨合路",
+    "road_type": "路",
+    "street_name": "虎桥东路",
+    "district_name": "浦口区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.596723,
+    "latitude": 32.013965
+  },
+  {
+    "road_name": "陵园路",
+    "road_type": "路",
+    "street_name": "中山陵商业街",
+    "district_name": "玄武区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.852075,
+    "latitude": 32.05631
+  },
+  {
+    "road_name": "翠竹路",
+    "road_type": "路",
+    "street_name": "花园路",
+    "district_name": "玄武区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.817867,
+    "latitude": 32.081168
+  },
+  {
+    "road_name": "广洋路",
+    "road_type": "路",
+    "street_name": "佳营东路",
+    "district_name": "秦淮区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.826244,
+    "latitude": 31.991784
+  },
+  {
+    "road_name": "商院路",
+    "road_type": "路",
+    "street_name": "光华路",
+    "district_name": "秦淮区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.826621,
+    "latitude": 32.016954
+  },
+  {
+    "road_name": "利济巷",
+    "road_type": "巷",
+    "street_name": "利济巷",
+    "district_name": "秦淮区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.797981,
+    "latitude": 32.039979
+  },
+  {
+    "road_name": "琵琶街",
+    "road_type": "街",
+    "street_name": "大石坝街",
+    "district_name": "秦淮区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.790939,
+    "latitude": 32.019285
+  },
+  {
+    "road_name": "御道街",
+    "road_type": "街",
+    "street_name": "御道街",
+    "district_name": "秦淮区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.814703,
+    "latitude": 32.014727
+  },
+  {
+    "road_name": "文思巷",
+    "road_type": "巷",
+    "street_name": "文思巷",
+    "district_name": "秦淮区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.796958,
+    "latitude": 32.026668
+  },
+  {
+    "road_name": "程阁老巷",
+    "road_type": "巷",
+    "street_name": "火瓦巷",
+    "district_name": "秦淮区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.785658,
+    "latitude": 32.034594
+  },
+  {
+    "road_name": "春熙路",
+    "road_type": "路",
+    "street_name": "龙西路",
+    "district_name": "雨花台区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.759318,
+    "latitude": 31.960564
+  },
+  {
+    "road_name": "汉中路",
+    "road_type": "路",
+    "street_name": "汉中路",
+    "district_name": "鼓楼区",
+    "city_name": "南京市",
+    "source": "高德地图",
+    "longitude": 118.777955,
+    "latitude": 32.042217
+  }
+]
